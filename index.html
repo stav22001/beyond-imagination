@@ -636,6 +636,111 @@
         body.cinematic-mode .portfolio-pagination { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); border: 1px solid rgba(157, 142, 196, 0.2); box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
         body.cinematic-mode .page-num { color: rgba(255, 255, 255, 0.3); }
         body.cinematic-mode .page-num.active { color: #f3f0ff; }
+        
+        /* ===== יישור מדויק של 3 כרטיסי הטריילרים (מחשב, טאבלט ונייד רוחבי) ===== */
+@media (min-width: 951px) {
+    .trailer-marketing .bio-text,
+    .trailer-chosen .bio-text,
+    .trailer-future .bio-text {
+        line-height: 1.55;
+        min-height: 165px;
+    }
+
+    .trailer-marketing .watch-button,
+    .trailer-chosen .watch-button,
+    .trailer-future .watch-button {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        padding: 0 10px;
+        font-size: 14px;
+        line-height: 1.2;
+    }
+
+    .trailer-marketing .poster-link:first-of-type {
+        margin-top: 25px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .trailer-marketing .poster-link + .poster-link {
+        margin-top: 0 !important;
+        margin-bottom: 25px !important;
+    }
+
+    .trailer-marketing .poster-link + .poster-link .watch-button {
+        margin-top: 0 !important;
+    }
+
+    .trailer-chosen .poster-link,
+    .trailer-future .poster-link {
+        margin-top: 25px !important;
+        margin-bottom: 83px !important;
+    }
+}
+
+@media (min-width: 1201px) {
+    .trailer-marketing .bio-text,
+    .trailer-chosen .bio-text,
+    .trailer-future .bio-text {
+        min-height: 115px;
+    }
+
+    .trailer-marketing .watch-button,
+    .trailer-chosen .watch-button,
+    .trailer-future .watch-button {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .trailer-marketing h3.project-title,
+    .trailer-chosen h3.project-title,
+    .trailer-future h3.project-title {
+        min-height: 36px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .trailer-marketing .bio-text,
+    .trailer-chosen .bio-text,
+    .trailer-future .bio-text {
+        min-height: 110px !important;
+    }
+
+    .trailer-marketing .watch-button,
+    .trailer-chosen .watch-button,
+    .trailer-future .watch-button {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: 36px !important;
+        padding: 0 6px !important;
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    .trailer-marketing .poster-link:first-of-type {
+        margin-top: 10px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .trailer-marketing .poster-link + .poster-link {
+        margin-top: 0 !important;
+        margin-bottom: 10px !important;
+    }
+
+    .trailer-marketing .poster-link + .poster-link .watch-button {
+        margin-top: 0 !important;
+    }
+
+    .trailer-chosen .poster-link,
+    .trailer-future .poster-link {
+        margin-top: 10px !important;
+        margin-bottom: 52px !important;
+    }
+}
     </style>
 </head>
 <body class="lang-he">
